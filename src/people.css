@@ -18,7 +18,7 @@
   .leader-profile-photo-window { position: absolute; inset: 0; overflow: hidden; border-radius: 1.5625cqw; background: #ddd; }
   .leader-profile-cropped-photo { position: absolute; max-width: none; height: auto; }
   .leader-profile[data-portrait-side="left"] { width: 92.796354cqw; min-height: 32.073958cqw; margin-left: .1875cqw; }
-  .leader-profile[data-portrait-side="left"] .leader-profile-copy { width: 57.916667cqw; margin-left: 34.03125cqw; padding-top: 2.16875cqw; padding-bottom: 4.134115cqw; }
+  .leader-profile[data-portrait-side="left"] .leader-profile-copy { width: 57.916667cqw; margin-left: 34.03125cqw; padding-top: 2.16875cqw; padding-bottom: 4.134115cqw; padding-right: 2.96875cqw;}
   .leader-profile[data-portrait-side="left"] .leader-profile-portrait { left: .729167cqw; top: 1.757292cqw; width: 31.063542cqw; height: 29.565104cqw; }
   .founder-profiles .leader-profile { width: 92.795833cqw; min-height: 32.319271cqw; background: linear-gradient(90deg,#5ab2ff,#8696ff); box-shadow: 0 0 0 3px white; }
   .founder-profiles .leader-profile-fill { background: linear-gradient(90deg,#5ab2ff,#8696ff); }
@@ -38,12 +38,12 @@
   .people-values::before { content: ""; position: absolute; inset: 0 0 auto; height: 24.817708cqw; background: #f7f5f3; }
   .people-values-intro { position: relative; }
   .people-values-intro .people-section-title { color: #5ab2ff; }
-  .people-values-intro > p { margin-top: .885417cqw; font-family: var(--people-copy); font-size: 1.302083cqw; font-weight: 600; line-height: 1.24; }
+  .people-values-intro > p {font-family: var(--people-copy); font-size: 1.302083cqw; font-weight: 600; line-height: 1.24; }
   .family-leadership { position: relative; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 2.395833cqw; width: 90.520833cqw; margin: 2.760417cqw 0 0 .15625cqw; color: black; text-align: center; }
   .family-leader-portrait { position: relative; aspect-ratio: 400/475; overflow: hidden; border-radius: 1.041667cqw; background: #f6f5f3; }
   .family-leader-portrait img { position: absolute; max-width: none; height: auto; }
   .family-leader h3 { overflow-wrap: anywhere; margin-top: 1.40625cqw; font-family: var(--people-display); font-size: 1.302083cqw; font-weight: 900; line-height: 1; text-transform: uppercase; font-kerning: normal; font-synthesis: none; letter-spacing: 0; }
-  .family-leader > p { margin-top: .46875cqw; font-family: var(--people-copy); font-size: 1.041667cqw; font-weight: 600; line-height: 1.35; text-transform: uppercase; }
+  .family-leader > p { font-family: var(--people-copy); font-size: 1.041667cqw; font-weight: 600; line-height: 1.35; text-transform: uppercase; }
   .people-values-grid { position: relative; left: -.078125cqw; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.25cqw 2.083333cqw; width: 85.260417cqw; margin: 4.0625cqw auto 0; color: white; font-family: var(--people-copy); font-weight: 600; text-align: center; }
   .people-values-grid article { min-height: 10.15625cqw; padding: 1.09375cqw .729167cqw 1.25cqw; border-radius: .729167cqw; background: linear-gradient(90deg,#5ab2ff,#8696ff,#5ab2ff); }
   .people-values-grid article:first-child { padding-top: 1.510417cqw; }

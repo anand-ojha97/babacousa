@@ -44,7 +44,7 @@ export default function Innovation() {
         </ScrollReveal>
         <ScrollReveal className="business-reveal relative overflow-hidden rounded-[2.083333cqw] min-[1001px]:absolute min-[1001px]:left-[6.592188cqw] min-[1001px]:top-[15.229167cqw] min-[1001px]:w-[86.358854cqw] max-[1001px]:mx-6 max-[1001px]:mt-8 max-[1001px]:rounded-[26px] max-[640px]:mx-4">
           <figure className="brand-photo-hover relative aspect-[1659/461] overflow-hidden">
-            <img src={`${images}product-sourcing-rice-fields.png`} alt="Farmers tending South Indian rice fields at dawn, with a village and a cyclist in the background" width="1659" height="461" loading="lazy" decoding="async" className="block h-auto w-full" />
+            <img src={`${images}product-sourcing-rice-fields.webp`} alt="Farmers tending South Indian rice fields at dawn, with a village and a cyclist in the background" width="1659" height="461" loading="lazy" decoding="async" className="block h-auto w-full" />
           </figure>
           <ol className="business-gradient grid min-h-[10.729167cqw] grid-cols-4 px-[1.041667cqw] pb-[1.5625cqw] pt-[1.666667cqw] text-center text-white max-[1001px]:grid-cols-2 max-[1001px]:gap-x-5 max-[1001px]:gap-y-8 max-[1001px]:px-5 max-[1001px]:py-7 max-[640px]:gap-x-4 max-[640px]:gap-y-7 max-[640px]:px-4">
             {sourcingPrinciples.map(({ title, lines }, index) => (

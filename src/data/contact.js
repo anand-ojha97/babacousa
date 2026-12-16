@@ -1,6 +1,6 @@
 // Location details and form fields from https://babcofoods.com/contact-us/.
 // Support email is published at https://babcofoods.com/privacy-policy/.
-export const contactEmail = "support@babcofoods.com";
+export const contactEmail = "contact@babcofoods.com";
 export const contactPrivacyUrl = "https://babcofoods.com/privacy-policy/";
 export const contactPhone = "+1-866-216-9619";
 export const contactFax = "+1-732-667-7578";
@@ -19,14 +19,14 @@ export const contactOffices = [
   },
   {
     id: "chicago", city: "Chicago, IL", region: "US Midwest",
-    mapImage: "/images/contact-maps/chicago-map.svg",
+    mapImage: "/images/contact-maps/chicago-map.webp",
     map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d763679.5017775409!2d-88.63989640712171!3d41.609850655055794!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xfa6cfba0ba1a939a!2sBabco%20Foods%20International!5e0!3m2!1sen!2sin!4v1633242023802!5m2!1sen!2sin",
     title: "US Midwest Distribution Center",
     address: "215 S Fairbank St", cityStateZip: "Addison, IL 60101, USA", phone: contactPhone,
   },
   {
     id: "dallas", city: "Dallas, TX", region: "Southern US",
-    mapImage: "/images/contact-maps/dallas-map.svg",
+    mapImage: "/images/contact-maps/dallas-map.webp",
     map: "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d735139.5664927831!2d-97.15424587743948!3d32.90786569136233!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x48433f1bcd9e19a4!2sBabco%20Foods%20International!5e0!3m2!1sen!2sin!4v1633241647903!5m2!1sen!2sin",
     title: "Southern US Distribution Center",
     address: "151 Regal Row #233", cityStateZip: "Dallas, TX 75247, USA", phone: "+1-469-404-1893",

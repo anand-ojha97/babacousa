@@ -11,12 +11,13 @@ const imagePath = "/images/our-brands/";
 const contentWidth =
   "mx-auto w-[91.137cqw] max-[1001px]:w-[calc(100%_-_48px)] max-[640px]:w-[calc(100%_-_32px)]";
 
-function ProductBanner({ name, slug, image, alt, index, width, height, position, featured }) {
+function ProductBanner({ name, slug, image, alt, index,url, width, height, position, featured }) {
   return (
     <Link
       data-reveal
       data-product-banner={slug}
-      to={`/?brand=${index}#brands`}
+      to={url}
+      target="_blank"
       aria-label={`Explore ${name} products`}
       className={`relative block min-w-0 overflow-hidden rounded-[3.125cqw] bg-[#f6f5f3] max-[1001px]:rounded-[24px] ${featured ? "col-span-2 w-full aspect-[2740/595] transition-shadow hover:shadow-lg focus-visible:shadow-lg max-[640px]:col-span-1" : "brand-photo-hover aspect-[755/333] max-[640px]:aspect-[16/9]"}`}
     >
@@ -83,12 +84,12 @@ export default function OurBrands() {
           aria-label="Explore our inhouse brands"
           className={`${contentWidth} relative mt-[3.403646cqw] grid grid-cols-4 gap-[3.55469cqw] max-[1001px]:mt-8 max-[1001px]:gap-5 max-[640px]:grid-cols-2 max-[640px]:gap-4`}
         >
-          {inhouseBrands.map(({ name, slug, index }) => (
+          {inhouseBrands.map(({ name, slug, index,url }) => (
             <Link
               key={slug}
               data-reveal
               style={{ "--reveal-delay": `${index * 70}ms` }}
-              to={`/?brand=${index}#brands`}
+              to={url}
               aria-label={`Explore ${name} products`}
               className="brand-card-hover flex aspect-[294/142.45] items-center justify-center overflow-hidden rounded-[1.04167cqw] bg-[#f6f5f3] max-[1001px]:rounded-[16px]"
             >

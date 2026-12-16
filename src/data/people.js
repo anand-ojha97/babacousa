@@ -1,12 +1,12 @@
 // Layout, portraits and lettering follow the updated Our People (2).pdf.
 // The PDF uses different original Bob photographs in his profile and family row.
-const bobFamilyPortrait = { src: "bob-profile-updated.jpg", width: 1122, height: 1402 };
+const bobFamilyPortrait = { src: "bob-profile-design.png", width: 1122, height: 1402 };
 export const leadershipIntroduction = "Babco Foods is led by an experienced management team whose vision and hands-on leadership have driven the company’s consistent growth and strong presence in the U.S. food industry. Based in New Jersey, our leadership team has guided the company’s progress since its founding in 2002.";
 export const founders = [
   {
     id: "robert-bob-vaz", name: "Robert (Bob) Vaz", role: "Partner & CEO", side: "right", theme: "blue",
     photo: {
-      src: "bob-profile-design.jpg", width: 1122, height: 1402,
+      src: "bob-profile-design.png", width: 1122, height: 1402,
       crop: { left: "-5.915%", top: "-9.214%", width: "111.89%" },
     },
     paragraphs: [
@@ -17,7 +17,7 @@ export const founders = [
   {
     id: "olivia-vaz", name: "Olivia Vaz", role: "Partner & CFO", side: "left", theme: "blue",
     photo: {
-      src: "family-olivia.jpg", width: 1024, height: 1536,
+      src: "family-olivia.webp", width: 1024, height: 1536,
       crop: { left: "-4.795278%", top: "-20.604%", width: "109.591899%" },
     },
     paragraphs: [
@@ -104,8 +104,8 @@ export const leadership = [
 // Original photographs and crop positions from family_value.pdf.
 const familyPortraits = {
   "robert-bob-vaz": { ...bobFamilyPortrait, crop: { left: "-11.724%", top: "-5.0655%", width: "123.455%" } },
-  "olivia-vaz": { src: "family-olivia.jpg", width: 1024, height: 1536, crop: { left: "-4.795%", top: "-13.313%", width: "109.59%" } },
-  "ken-vaz": { src: "family-ken.jpg", width: 1122, height: 1402, crop: { left: "-14.682%", top: "-10.575%", width: "123.455%" } },
+  "olivia-vaz": { src: "family-olivia.webp", width: 1024, height: 1536, crop: { left: "-4.795%", top: "-13.313%", width: "109.59%" } },
+  "ken-vaz": { src: "family-ken.webp", width: 1122, height: 1402, crop: { left: "-14.682%", top: "-10.575%", width: "123.455%" } },
   "jean-vaz-gerencser": { src: "family-jean.jpg", width: 1024, height: 1536, crop: { left: "-4.795%", top: "-3.2856%", width: "109.59%" } },
 };
 

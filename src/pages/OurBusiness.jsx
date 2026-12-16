@@ -110,14 +110,14 @@ export default function OurBusiness() {
       <section id="business-logistics" aria-labelledby="logistics-title" className="business-gradient relative overflow-hidden min-[1001px]:min-h-[49.635417cqw] max-[1001px]:pt-8">
         <ScrollReveal className="business-reveal relative min-[1001px]:min-h-[10.9375cqw] min-[1001px]:px-[3.7328cqw] min-[1001px]:pb-[1.5625cqw] min-[1001px]:pt-[1.65885cqw] max-[1001px]:px-6">
           <h2 id="logistics-title" className={`${display} business-step text-[4.6875cqw] leading-none text-white max-[1001px]:text-[clamp(32px,4.6vw,46px)]`}>Logistics</h2>
-          <p className={`${paragraph} business-step mt-[1.0115cqw] text-[1.822917cqw] leading-[1.2] text-white max-[1001px]:mt-5 max-[1001px]:text-base max-[1001px]:leading-[1.55]`} style={{ "--step-delay": "100ms" }}>
+          <p className={`${paragraph} business-step text-[1.822917cqw] leading-[1.2] text-white max-[1001px]:mt-5 max-[1001px]:text-base max-[1001px]:leading-[1.55]`} style={{ "--step-delay": "100ms" }}>
             Our logistics ensure efficient storage, accurate order handling, and on-time delivery while maintaining
             <br className="max-[1001px]:hidden" /> product quality and supply reliability.
           </p>
         </ScrollReveal>
         <div className="relative min-[1001px]:h-[40cqw] min-[1001px]:overflow-hidden">
           <ScrollReveal className="pointer-events-none absolute inset-0 max-[1001px]:hidden">
-            <img src={`${images}logistics-truck-updated.png`} alt="A Babco refrigerated delivery truck in a shipping container yard at dusk" width="1920" height="768" loading="lazy" className="reveal-truck absolute inset-0 size-full max-w-none object-contain" />
+            <img src={`${images}logistics-truck-updated.webp`} alt="A Babco refrigerated delivery truck in a shipping container yard at dusk" width="1920" height="768" loading="lazy" className="reveal-truck absolute inset-0 size-full max-w-none object-contain" />
           </ScrollReveal>
           <ScrollReveal className="business-reveal relative z-10 min-[1001px]:absolute min-[1001px]:left-[3.645833cqw] min-[1001px]:top-[4.166667cqw] min-[1001px]:w-[93.072917cqw] max-[1001px]:mx-auto max-[1001px]:mt-8 max-[1001px]:w-[calc(100%_-_48px)]">
             <ol className="grid grid-cols-5 gap-[0.9375cqw] max-[1001px]:grid-cols-2 max-[1001px]:gap-5 max-[640px]:grid-cols-1 max-[640px]:gap-4">
@@ -132,7 +132,7 @@ export default function OurBusiness() {
             </ol>
           </ScrollReveal>
           <ScrollReveal className="relative mt-3 hidden aspect-[1920/768] overflow-hidden max-[1001px]:block" aria-hidden="true">
-            <img src={`${images}logistics-truck-updated.png`} alt="" width="1920" height="768" loading="lazy" className="reveal-truck block h-auto w-full max-w-none" />
+            <img src={`${images}logistics-truck-updated.webp`} alt="" width="1920" height="768" loading="lazy" className="reveal-truck block h-auto w-full max-w-none" />
           </ScrollReveal>
         </div>
       </section>

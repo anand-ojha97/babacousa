@@ -105,7 +105,7 @@
   .contact-copy-status { margin-top: 16px; color: #174c38; font-size: 14px; }
   .contact-locations { padding: 4.166667cqw 3.385417cqw 4.6875cqw; }
   .contact-locations-intro .contact-section-title { color: #2679bc; }
-  .contact-locations-intro > p:last-child { margin-top: 1.25cqw; font-family: var(--font-paragraph); font-size: clamp(16px,1.302083cqw,28px); line-height: 1.5; }
+  .contact-locations-intro > p:last-child {font-family: var(--font-paragraph); font-size: clamp(16px,1.302083cqw,28px); line-height: 1.5; }
   .contact-location-layout { display: grid; grid-template-columns: minmax(0,.7fr) minmax(0,1.3fr); gap: 2.604167cqw; margin-top: 2.604167cqw; align-items: start; }
   .contact-office-picker { display: grid; gap: 14px; }
   .contact-office-picker button { display: grid; grid-template-columns: 26px minmax(0,1fr) 22px; align-items: center; gap: 16px; padding: 20px; border: 1px solid #d7e5f2; border-radius: 20px; background: #f5f8fc; text-align: left; color: #234665; }
