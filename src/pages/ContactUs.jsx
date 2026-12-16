@@ -21,8 +21,8 @@ export default function ContactUs() {
           <p className="contact-intro-lead">We value your feedback.</p>
           <p>To learn more about Babco Foods or become a customer, tell us how we can help.</p>
           <div className="contact-direct-links">
-            <a href={phoneHref(contactPhone)}><span className="contact-direct-icon"><Phone aria-hidden="true" /></span><span><small>Call us</small><strong>{contactPhone}</strong></span><ArrowUpRight aria-hidden="true" /></a>
-            <a href={`mailto:${contactEmail}`}><span className="contact-direct-icon"><Mail aria-hidden="true" /></span><span><small>Email us</small><strong>{contactEmail}</strong></span><ArrowUpRight aria-hidden="true" /></a>
+            <a href={phoneHref(contactPhone)}><span className="contact-direct-icon"><Phone aria-hidden="true" /></span><span><strong>{contactPhone}</strong></span><ArrowUpRight aria-hidden="true" /></a>
+            <a href={`mailto:${contactEmail}`}><span className="contact-direct-icon"><Mail aria-hidden="true" /></span><span><strong>{contactEmail}</strong></span><ArrowUpRight aria-hidden="true" /></a>
           </div>
         </div>
         <div data-reveal><ContactForm /></div>

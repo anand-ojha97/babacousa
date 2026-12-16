@@ -19,7 +19,7 @@ export default function AboutCapabilities() {
               <img src={item.image.src} alt={item.image.alt}
                 width={item.image.width} height={item.image.height}
                 loading="lazy" decoding="async"
-                style={{ objectPosition: item.image.position, objectFit: item.image.fit ?? "cover", ...(item.image.nativeSize ? { maxWidth: item.image.width, maxHeight: item.image.height } : {}) }} />
+                 />
             </div>
             <figcaption className="capability-card-copy">
               <h4>{item.title}</h4>

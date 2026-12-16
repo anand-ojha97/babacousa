@@ -27,15 +27,15 @@
   }
   .capabilities-heading h2 {
     padding-left: 0.36849cqw;
-    font-size: clamp(42px, min(4.3cqw, 8svh), 84px);
+    font-size: clamp(84px, min(4.3cqw, 8svh), 84px);
     line-height: 1;
   }
   .capabilities-heading h3 {
     display: flex;
     flex-direction: column;
     gap: 0;
-    font-size: clamp(28px, min(3.5cqw, 5.5svh), 64px);
-    line-height: 1.2;
+    font-size: clamp(56px, min(3.5cqw, 5.5svh), 64px);
+    line-height: 1;
   }
   .capabilities-intro {
     margin-top: 12px;
@@ -90,11 +90,11 @@
     text-align: center;
   }
   .capability-card h4 {
-    font-size: clamp(20px, min(1.6cqw, 3.1svh), 30px);
+    font-size: clamp(30px, min(1.6cqw, 3.1svh), 30px);
     line-height: 1.15;
   }
   .capability-card-copy p {
-    margin-top: 8px;
+    margin-top: 0;
     font-family: var(--font-paragraph);
     font-size: clamp(13px, min(1.1cqw, 1.9svh), 18px);
     font-weight: 600;

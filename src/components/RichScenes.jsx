@@ -1,117 +1,126 @@
-import { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import scenes from "../data/richScenes.json";
 import { richSceneImages } from "../data/richImages.js";
-import { headingText } from "../styles.js";
-// The old subset face used enlarged glyphs; compensate when using Mula R.
-const headingFontScale = 90 / 66.78;
+import { headingText, richSceneCss } from "../styles.js";
 
-// Layout positions live in richScenes.json; each headline has its own images.
-export default function RichScenes() {
+const slots = ["topLeft", "topCenter", "topRight", "bottomLeft", "bottomCenter", "bottomRight"];
+
+export default function RichScenes({ autoPlay = true } = {}) {
   const section = useRef(null);
+  const touch = useRef(null);
   const [sceneIndex, setSceneIndex] = useState(0);
   const [inView, setInView] = useState(false);
   const [visible, setVisible] = useState(true);
   const [reducedMotion, setReducedMotion] = useState(false);
-  // Observe visibility and the visitor's motion preference.
+  const playing = autoPlay && inView && visible && !reducedMotion;
+
   useEffect(() => {
-    const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const motion = () => setReducedMotion(preference.matches);
-    const visibility = () => setVisible(document.visibilityState === "visible");
-    motion();
-    visibility();
-    preference.addEventListener("change", motion);
-    document.addEventListener("visibilitychange", visibility);
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const onMotion = () => setReducedMotion(motion.matches);
+    const onVisibility = () => setVisible(!document.hidden);
+    onMotion();
+    onVisibility();
+    motion.addEventListener("change", onMotion);
+    document.addEventListener("visibilitychange", onVisibility);
+
     const observer = new IntersectionObserver(
-      (entries) => setInView(entries[0].isIntersecting),
+      ([entry]) => setInView(entry.intersectionRatio >= 0.2),
       { threshold: 0.2 },
     );
-    if (section.current) observer.observe(section.current);
+    observer.observe(section.current);
     return () => {
       observer.disconnect();
-      preference.removeEventListener("change", motion);
-      document.removeEventListener("visibilitychange", visibility);
+      motion.removeEventListener("change", onMotion);
+      document.removeEventListener("visibilitychange", onVisibility);
     };
   }, []);
+
   useEffect(() => {
-    if (!inView || !visible || reducedMotion) return;
-    // Move to the next headline every four seconds.
+    if (!playing) return;
+    // A swipe or dot selection gives the new scene a full four seconds.
     const timer = window.setTimeout(
-      () => setSceneIndex((current) => (current + 1) % scenes.length),
+      () => setSceneIndex((index) => (index + 1) % scenes.length),
       4000,
     );
     return () => window.clearTimeout(timer);
-  }, [sceneIndex, inView, visible, reducedMotion]);
+  }, [sceneIndex, playing]);
+
+  function select(index) {
+    setSceneIndex((index + scenes.length) % scenes.length);
+  }
+
+  function handleKey(event) {
+    if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+    event.preventDefault();
+    select(sceneIndex + (event.key === "ArrowRight" ? 1 : -1));
+  }
+
+  function handleSwipe(event) {
+    if (!touch.current) return;
+    const last = event.changedTouches[0];
+    const dx = last.clientX - touch.current.clientX;
+    const dy = last.clientY - touch.current.clientY;
+    touch.current = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      select(sceneIndex + (dx < 0 ? 1 : -1));
+    }
+  }
+
   return (
     <section
       id="about"
       ref={section}
-      className="relative aspect-[1920/953] overflow-hidden bg-[linear-gradient(90deg,#ff7474_0%,#e92d2e_50%,#ab020a_100%)] text-white max-[640px]:aspect-[1/1.06] [&_button:focus-visible]:outline-white"
-      aria-label="Rich, authentic, fresh, delicious, and homestyle"
+      className="babco-rich"
       aria-roledescription="carousel"
+      aria-label="South Indian food"
+      onKeyDown={handleKey}
+      onTouchStart={(event) => { touch.current = event.touches[0]; }}
+      onTouchEnd={handleSwipe}
+      onTouchCancel={() => { touch.current = null; }}
     >
-      {scenes.map((item, index) => (
-        <div
-          key={item.title}
-          className={`absolute inset-0 pointer-events-none transition-opacity duration-[600ms] ${sceneIndex === index ? "opacity-100" : "opacity-0"}`}
-          aria-hidden={sceneIndex !== index}
-          data-rich-scene
-          data-active={sceneIndex === index}
-          aria-label={`${index + 1} of ${scenes.length}: ${item.title}`}
-        >
-          {richSceneImages[item.title].map((portrait, i) => (
-            <img
-              key={portrait.src}
-              className={`scene-photo absolute rounded-[2cqw] object-cover transition-transform duration-[800ms] ease-out left-[var(--portrait-left)] top-[var(--portrait-top)] w-[var(--portrait-width)] h-[var(--portrait-height)] max-[640px]:rounded-[15px] max-[640px]:left-[var(--portrait-mobile-left)] max-[640px]:top-[var(--portrait-mobile-top)] max-[640px]:w-[var(--portrait-mobile-width)] max-[640px]:h-[var(--portrait-mobile-height)] ${sceneIndex === index ? "translate-y-0" : "translate-y-[6px]"}`}
-              style={{
-                objectPosition: portrait.objectPosition,
-                "--portrait-left": `${item.desktop[i].left}%`,
-                "--portrait-top": `${item.desktop[i].top}%`,
-                "--portrait-width": `${item.desktop[i].width}%`,
-                "--portrait-height": `${item.desktop[i].height}%`,
-                "--portrait-mobile-left": `${item.mobile[i].left}%`,
-                "--portrait-mobile-top": `${item.mobile[i].top}%`,
-                "--portrait-mobile-width": `${item.mobile[i].width}%`,
-                "--portrait-mobile-height": `${item.mobile[i].height}%`,
-              }}
-              src={portrait.src}
-              alt={portrait.alt}
-              width={portrait.width}
-              height={portrait.height}
-              loading="lazy"
-              decoding="async"
-            />
-          ))}
-          <h2
-            className={`${headingText} absolute left-1/2 top-[38%] flex h-[24%] -translate-x-1/2 transition-opacity duration-150 ${sceneIndex === index ? "opacity-100 delay-150" : "opacity-0 delay-0"} items-center justify-center whitespace-nowrap w-[var(--heading-width)] text-[length:var(--heading-font)] max-[640px]:w-[var(--mobile-heading-width)] max-[640px]:text-[length:var(--mobile-heading-font)]`}
-            style={{
-              "--heading-width": `${item.headingWidth}%`,
-              "--mobile-heading-width": `${item.mobileHeadingWidth}%`,
-              "--heading-font": `${item.headingWidth * headingFontScale / item.headingEmWidth}cqw`,
-              "--mobile-heading-font": `${item.mobileHeadingWidth * headingFontScale / item.headingEmWidth}cqw`,
-            }}
+      <style>{richSceneCss}</style>
+      <div className="br-stage" aria-live={playing ? "off" : "polite"}>
+        {scenes.map(({ title }, index) => (
+          <div
+            key={title}
+            data-rich-scene=""
+            data-active={sceneIndex === index}
+            role="group"
+            aria-roledescription="slide"
+            aria-label={`${index + 1} of ${scenes.length}`}
+            aria-hidden={sceneIndex !== index}
           >
-            {item.title}
-          </h2>
-        </div>
-      ))}
-      <div className="absolute bottom-[3%] left-1/2 z-10 flex -translate-x-1/2 items-center max-[640px]:bottom-[1%]">
-        {scenes.map((item, index) => (
+            {richSceneImages[title].map((photo, i) => (
+              <div className="br-photo" key={photo.src} style={{ gridArea: slots[i] }}>
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  width={photo.width}
+                  height={photo.height}
+                  style={{ objectPosition: photo.objectPosition }}
+                  loading={index === sceneIndex ? "eager" : "lazy"}
+                  decoding="async"
+                  draggable={false}
+                />
+              </div>
+            ))}
+            <h2 className={`${headingText} br-title`}>{title}</h2>
+          </div>
+        ))}
+      </div>
+      <div className="br-controls" role="group" aria-label="Scene controls">
+        {scenes.map(({ title }, index) => (
           <button
-            key={item.title}
-            className="grid size-9 place-items-center max-[640px]:size-6"
-            aria-label={`Show ${item.title} scene`}
-            aria-pressed={sceneIndex === index}
-            onClick={() => {
-              setSceneIndex(index);
-            }}
+            type="button"
+            key={title}
+            aria-label={`Show ${title} scene`}
+            aria-pressed={index === sceneIndex}
+            onClick={() => select(index)}
           >
-            <span
-              className={`block h-[7px] rounded-full transition-[width,background] duration-200 ${sceneIndex === index ? "w-[22px] bg-white max-[640px]:w-4" : "w-[7px] bg-white/50"}`}
-            />
+            <span />
           </button>
         ))}
       </div>
-
     </section>
   );
 }

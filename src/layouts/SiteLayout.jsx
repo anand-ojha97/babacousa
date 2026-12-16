@@ -31,7 +31,7 @@ function OurTeamSection() {
         <figcaption className="flex min-h-[88px] items-center justify-center bg-linear-to-r from-babco-blue via-[#8696ff] to-babco-blue px-6 py-4 text-center text-white max-[640px]:min-h-[72px] max-[640px]:px-4 max-[640px]:py-3">
           <h2
             id="our-team-title"
-            className="font-heading text-[clamp(30px,2.5cqw,48px)] font-black uppercase leading-[1.2] tracking-normal [font-kerning:normal] [font-synthesis:none]"
+            className="font-heading text-[clamp(50px,2.5cqw,48px)] font-black uppercase leading-[1.2] tracking-normal [font-kerning:normal] [font-synthesis:none]"
           >
             Our Team
           </h2>
@@ -60,7 +60,7 @@ export default function SiteLayout() {
       <Header />
       <main id="main-content" ref={main} tabIndex={-1}>
         <Outlet />
-        {isPeoplePage && <OurTeamSection />}
+        {/* {isPeoplePage && <OurTeamSection />} */}
         <ScrollReveal key={pathname}>
           <FooterMarquee />
         </ScrollReveal>

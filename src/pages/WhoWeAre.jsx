@@ -17,7 +17,7 @@ function PageLink({ href, children, light = false }) {
       to={href}
       className={`action-hover inline-flex w-fit items-center gap-[0.6cqw] rounded-full px-[0.8333cqw] py-[0.45cqw] font-heading text-[1.034896cqw] font-black leading-[1.4] max-[1001px]:gap-2 max-[1001px]:px-4 max-[1001px]:py-2 max-[1001px]:text-sm ${light ? "bg-white text-[#0f440e] hover:bg-[#ffebc8]" : "bg-babco-blue text-[#0036ae] hover:bg-[#caddff]"}`}
     >
-      Go to Page <span className="sr-only">: {children}</span>
+      <span className="lineHeight">Go to Page </span>
       <ArrowUpRight
         className="size-[1.05cqw] max-[1001px]:size-[18px]"
         aria-hidden="true"
@@ -118,7 +118,7 @@ export default function WhoWeAre() {
               width="2941"
               height="1263"
               loading="lazy"
-              className="h-[22.2396cqw] w-full object-cover object-[center_47%] max-[1001px]:h-auto max-[1001px]:aspect-[2/1] max-[640px]:aspect-[4/3]"
+              className="h-[22.2396cqw] w-full object-cover object-[center_4%] max-[1001px]:h-auto max-[1001px]:aspect-[2/1] max-[640px]:aspect-[4/3]"
             />
             <figcaption
               className={`${caption} flex min-h-[7.4073cqw] items-center justify-center bg-linear-to-r from-babco-blue to-[#69a9ff] px-[2.5cqw] py-[1.25cqw] text-white max-[1001px]:px-6 max-[1001px]:py-6 max-[640px]:px-5`}
@@ -142,12 +142,12 @@ export default function WhoWeAre() {
       >
         <div data-reveal className="brand-photo-hover relative min-h-0 overflow-hidden rounded-[2.0833cqw] max-[1001px]:mx-auto max-[1001px]:aspect-[4/3] max-[1001px]:w-full max-[1001px]:max-w-[620px] max-[1001px]:rounded-[24px]">
           <img
-            src="/images/who-we-are/founders-bob-olivia-updated.webp"
+            src="/images/who-we-are/founders-bob-olivia-updated.png"
             alt="Babco Foods founders Bob and Olivia Vaz"
             width="1356"
             height="1233"
             loading="lazy"
-            className="absolute -left-[31.06826%] -top-[4.44158%] w-[151.0144%] max-w-none"
+            className="absolute -left-[8.06826%] -top-[4.44158%] w-[110.0144%] max-w-none"
           />
         </div>
         <div className="flex min-w-0 flex-col items-start">
@@ -221,7 +221,7 @@ export default function WhoWeAre() {
                 <img src={`/images/who-we-are/${moment.image}`} alt={moment.alt} width={moment.width} height={moment.height} loading="lazy" className="size-full object-cover" style={{ objectPosition: moment.position }} />
               </div>
               <figcaption className="mt-[1.25cqw] font-paragraph text-[max(16px,1.302083cqw)] leading-[1.24] tracking-normal [font-kerning:normal] [font-synthesis:none] [font-variant-ligatures:none] max-[1001px]:mt-5 max-[1001px]:text-lg max-[1001px]:leading-[1.4] max-[640px]:text-base max-[640px]:leading-[1.5]">
-                <h4 className="font-copy font-bold">{moment.title}</h4>
+                <h4 className="font-bold mula-font">{moment.title}</h4>
                 <p className="font-semibold">{moment.lines.map((line, index) => <span key={line} className="min-[1001px]:block">{line}{index < moment.lines.length - 1 ? " " : ""}</span>)}</p>
               </figcaption>
             </figure>

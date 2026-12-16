@@ -1,75 +1,207 @@
-// Replace src/data/brands.js with this file.
-// New video files belong in public/videos/ and are served from /videos/.
-// Meenu keeps one existing clip from public/videoss/.
-// Preserve this brand order so existing numeric brand links keep working.
-// Keep "adrash_snacks.mp4" exactly as shown in your uploaded file list.
-// Add categories with a unique id, a label and a video path. No images/posters.
+
 export const brandCatalog = [	
-  {
-    "name": "Anand",
-    "categories": [
-      {
-        "id": "anand-frozen-vegetables",
-        "label": "Frozen Vegetables",
-        "video": "/videos/anand_ash_gourd.mp4"
-      },
-      {
-        "id": "anand-frozen-food",
-        "label": "Frozen Food",
-        "video": "/videos/anand_ragi_puttu.mp4"
-      },
-      {
-        "id": "anand-dry-whole-chili",
-        "label": "Dry Whole Chili",
-        "video": "/videos/anand_dry_whole_chili.mp4"
-      },
-      {
-        "id": "anand-chili-powder",
-        "label": "Chili Powder",
-        "video": "/videos/anand_chili_powder.mp4"
-      },
-      {
-        "id": "anand-snacks",
-        "label": "Anand Snacks",
-        "video": "/videos/anand_snacks.mp4"
-      },
-      {
-        "id": "anand-jaggery",
-        "label": "Anand Jaggery",
-        "video": "/videos/anand_jaggery.mp4"
-      },
-      {
-        "id": "anand-millet",
-        "label": "Anand Millet",
-        "video": "/videos/anand_millet.mp4"
-      },
-      {
-        "id": "anand_fryums",
-        "label": "Anand Fryums",
-        "video" : "/videos/anand_fryums.mp4"    
-      }
-    ]
-  },
+
+{
+  name: "Anand",
+  categories: [
+    {
+      id: "anand-banana-chips",
+      label: "Banana Chips",
+      video: "/videos/banana_chips.mp4"
+    },
+    {
+      id: "anand-plantain-chips",
+      label: "Plantain Chips",
+      video: "/videos/plaintain_chips.mp4"
+    },
+    {
+      id: "anand-kerala-mixture",
+      label: "Kerala Mixture",
+      video: "/videos/kerala_mixture.mp4"
+    },
+    {
+      id: "anand-spicy-mixture",
+      label: "Spicy Mixture",
+      video: "/videos/spicy_mixture_hot.mp4"
+    },
+    {
+      id: "anand-andhra-mixture",
+      label: "Andhra Mixture",
+      video: "/videos/andhra_mixture.mp4"
+    },
+    {
+      id: "anand-baby-murukku",
+      label: "Baby Murukku",
+      video: "/videos/baby_murukku.mp4"
+    },
+    {
+      id: "anand-rice-murukku",
+      label: "Rice Murukku",
+      video: "/videos/rice_murukku.mp4"
+    },
+    {
+      id: "anand-grated-coconut",
+      label: "Grated Coconut",
+      video: "/videos/grated_coconut.mp4"
+    },
+    {
+      id: "anand-drumstick",
+      label: "Drumstick",
+      video: "/videos/drumstick.mp4"
+    },
+    {
+      id: "anand-kerala-parotta",
+      label: "Kerala Parotta",
+      video: "/videos/kerala_parotta.mp4"
+    },
+    {
+      id: "anand-malabar-parotta",
+      label: "Malabar Parotta",
+      video: "/videos/malabar_parotta.mp4"
+    },
+    {
+      id: "anand-medu-vada",
+      label: "Medu Vada",
+      video: "/videos/medu_vada.mp4"
+    },
+    {
+      id: "anand-dal-vada",
+      label: "Dal Vada",
+      video: "/videos/dal_vada.mp4"
+    },
+    {
+      id: "anand-white-idiyappam",
+      label: "White Idiyappam",
+      video: "/videos/white_idiyappam.mp4"
+    },
+    {
+      id: "anand-brown-idiyappam",
+      label: "Brown Idiyappam",
+      video: "/videos/brown_idiyappam.mp4"
+    },
+    {
+      id: "anand-jaggery-ela-ada",
+      label: "Jaggery Ela Ada",
+      video: "/videos/jaggery_ela_ada.mp4"
+    },
+    {
+      id: "anand-jackfruit-ela-ada",
+      label: "Jackfruit Ela Ada",
+      video: "/videos/jackfruit_ellaada.mp4"
+    }
+  ]
+}
+,
   {
     "name": "Adarsh",
     "categories": [
       {
         "id": "adarsh-snacks",
-        "label": "Snacks",
+        "label": "Spicy Mullu Murukku",
         "video": "/videos/adarsh_snacks.mp4"
-      }
-    ]
-  },
-  {
-    "name": "Meenu",
-    "categories": [
+      },
       {
-        "id": "meenu-frozen-fish",
-        "label": "Frozen Fish",
-        "video": "/videos/meenu_fish.mp4"
+        "id": "banana-chips-chilli",
+        "label": "Banana Chips Chilli",
+        "video": "/videos/adarsh_banana_chips_chili.mp4"
+      },
+      {
+        "id": "karasev",
+        "label": "Karasev",
+        "video": "/videos/karaseva.mp4"
+      },
+      {
+        "id": "manglore-snacks",
+        "label": "Manglore Mixture",
+        "video": "/videos/manglore_mixture.mp4"
+      },
+      {
+        "id": "muruku-snacks",
+        "label": "Murukku Sticks",
+        "video": "/videos/muruku_sticks.mp4"
       }
     ]
   },
+{
+  "name": "Meenu",
+  "categories": [
+    {
+      "id": "king-fish-curry-cut",
+      "label": "King Fish Curry Cut",
+      "video": "/videos/king_fish_curry_cut.mp4"
+    },
+    {
+      "id": "anchovy-pan-ready",
+      "label": "Anchovy Pan Ready (Large)",
+      "video": "/videos/anchovy_pan_ready.mp4"
+    },
+    {
+      "id": "grouper-steaks",
+      "label": "Grouper Steaks",
+      "video": "/videos/grouper_steaks.mp4"
+    },
+    {
+      "id": "mackerel-whole",
+      "label": "Mackerel Whole (Large)",
+      "video": "/videos/mackerel_whole.mp4"
+    },
+    {
+      "id": "ray-fish-steaks",
+      "label": "Ray Fish Steaks",
+      "video": "/videos/ray_fish_steaks.mp4"
+    },
+    {
+      "id": "mackerel-pan-ready-medium",
+      "label": "Mackerel Pan Ready (Medium)",
+      "video": "/videos/mackeral_pan_ready_headless_medium.mp4"
+    },
+    {
+      "id": "anchovy-pan-ready-small",
+      "label": "Anchovy Pan Ready (Small)",
+      "video": "/videos/anchovy_pan_ready_small.mp4"
+    },
+    {
+      "id": "sardine-pan-ready-medium",
+      "label": "Sardine Pan Ready (Medium)",
+      "video": "/videos/sardin_pan_ready_headless_medium.mp4"
+    },
+    {
+      "id": "sardine-pan-ready-large",
+      "label": "Sardine Pan Ready (Large)",
+      "video": "/videos/sardin_pan_ready_large.mp4"
+    },
+    {
+      "id": "black-pomfret-steaks",
+      "label": "Black Pomfret Steaks",
+      "video": "/videos/black_pomfert_steaks.mp4"
+    },
+    {
+      "id": "red-snapper-steaks",
+      "label": "Red Snapper Steaks",
+      "video": "/videos/red_snapper_steaks.mp4"
+    },
+    {
+      "id": "tuna-steaks",
+      "label": "Tuna Steaks",
+      "video": "/videos/tuna_steaks.mp4"
+    },
+    {
+      "id": "black-tiger-prawns",
+      "label": "Black Tiger Prawns",
+      "video": "/videos/black_tiger_prawns.mp4"
+    },
+    {
+      "id": "squid-rings",
+      "label": "Squid Rings",
+      "video": "/videos/squid_ring.mp4"
+    },
+    {
+      "id": "blue-swimmer-crab",
+      "label": "Cut Blue Swimmer Crab",
+      "video": "/videos/crab_box.mp4"
+    }
+  ]
+},
   {
     "name": "Ullasam",
     "categories": [

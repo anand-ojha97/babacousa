@@ -129,7 +129,7 @@ export default function BabcoStory() {
             width="2595"
             height="1102"
             loading="lazy"
-            className="absolute -left-[0.67325%] -top-[10.50237%] w-[102.19495%] max-w-none max-[1001px]:inset-0 max-[1001px]:size-full max-[1001px]:object-cover"
+            className="absolute w-[100%] max-w-none max-[1001px]:inset-0 max-[1001px]:size-full max-[1001px]:object-cover"
           />
         </figure>
       </section>
@@ -183,7 +183,7 @@ export default function BabcoStory() {
               <li
                 key={icon}
                 data-reveal
-                className="flex flex-col items-center gap-[0.738333cqw] text-center max-[1001px]:gap-3"
+                className="flex flex-col items-left  gap-[0.738333cqw] text-left max-[1001px]:gap-3 valueText"
               >
                 <span
                   className={`${display} text-[1cqw] leading-[1.35] max-[1001px]:text-base max-[640px]:text-sm`}

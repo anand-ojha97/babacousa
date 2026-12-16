@@ -41,7 +41,7 @@ export const joyMoments = [
 // Operations cards in the order shown in the approved design reference.
 export const aboutCapabilities = [
   {
-    title: "Import & Supply",
+    title: "Global supply Chain",
     text: "Connecting products and suppliers with the U.S. market.",
     lines: ["Connecting products and suppliers", "with the U.S. market."],
     image: {
@@ -55,7 +55,7 @@ export const aboutCapabilities = [
     text: "Building retailer relationships and moving products into stores through Babco’s sales and distribution organization.",
     lines: ["Building retailer relationships and moving products", "into stores through Babco’s sales and", "distribution organization."],
     image: {
-      src: "/images/who-we-are/operation-distribution-hd.png",
+      src: "/images/who-we-are/operation-distribution-hd.webp",
       alt: "A Babco refrigerated delivery truck outside a supermarket",
       width: 1672, height: 941, position: "50% 50%",
     },
