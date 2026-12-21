@@ -445,6 +445,11 @@
   #gallery-title{
     font-size: 108px !important;
   }
+  @media (max-width: 640px) {
+    #gallery-title {
+      font-size: clamp(44px, 12vw, 64px) !important;
+    }
+  }
   @media (width < 1001px) {
     .history-list::before,
     .history-list::after {
